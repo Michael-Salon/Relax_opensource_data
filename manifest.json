@@ -1,0 +1,128 @@
+{
+  "filename": "OpenSearch-VL-K31-train-00000-of-00001_converted_noextract.parquet",
+  "bytes": 9994581265,
+  "sha256": "bc0643cb5c8449caead46be535c18bd3ce5884ce445f9d5ae1cd0289271a5a82",
+  "rows": 34607,
+  "parts": [
+    {
+      "file": "train.parquet.part001",
+      "offset": 0,
+      "size": 500000000,
+      "sha256": "c9c560e580407ff37c9c7196b1d23792c942efd8fe01b3439a2bb902bb86a87a"
+    },
+    {
+      "file": "train.parquet.part002",
+      "offset": 500000000,
+      "size": 500000000,
+      "sha256": "813aa1efba94573197e4514a3228f882dd72b0df8da67a2cd89dcacb342bf9da"
+    },
+    {
+      "file": "train.parquet.part003",
+      "offset": 1000000000,
+      "size": 500000000,
+      "sha256": "1b0edc18bdde6a5f48f10e5f837f5314c2be7cd3899418059549839b68abf743"
+    },
+    {
+      "file": "train.parquet.part004",
+      "offset": 1500000000,
+      "size": 500000000,
+      "sha256": "4a546cab525740698e8d50fc6a78a0f115be06cb2f1f1b535d9085ccef6ccbc1"
+    },
+    {
+      "file": "train.parquet.part005",
+      "offset": 2000000000,
+      "size": 500000000,
+      "sha256": "198e73e62dffbf539c650e9a59af720ef8c605047d282c74c2a3545586a72137"
+    },
+    {
+      "file": "train.parquet.part006",
+      "offset": 2500000000,
+      "size": 500000000,
+      "sha256": "575974243d8b524151e3350c5b6c3cfca406eef3eabd898f9eecdf937108273c"
+    },
+    {
+      "file": "train.parquet.part007",
+      "offset": 3000000000,
+      "size": 500000000,
+      "sha256": "dad731879dbe7a159dd536c23f7814a9405c6d11e0eee3b0c0b457d044b8b826"
+    },
+    {
+      "file": "train.parquet.part008",
+      "offset": 3500000000,
+      "size": 500000000,
+      "sha256": "e4f4cc54e6cb9af242d267886cdb7fe7351623f3c9b827fb43e53ee84ffcfc41"
+    },
+    {
+      "file": "train.parquet.part009",
+      "offset": 4000000000,
+      "size": 500000000,
+      "sha256": "166c0ab7f44a6906700df06fe4a28ea5b01c44349b361285e505e35b87b66284"
+    },
+    {
+      "file": "train.parquet.part010",
+      "offset": 4500000000,
+      "size": 500000000,
+      "sha256": "e0605a6fa91b15d75154a61724c6610c06e8560106e3ca0b4210d04696606389"
+    },
+    {
+      "file": "train.parquet.part011",
+      "offset": 5000000000,
+      "size": 500000000,
+      "sha256": "ae11b2725afc468593cfbe2550519d5cf217d51b0e580ed3e57f207a61c21893"
+    },
+    {
+      "file": "train.parquet.part012",
+      "offset": 5500000000,
+      "size": 500000000,
+      "sha256": "e39d7387b4b608bfb65e3629e6a4a3fd0b2e8b905b100202ffd62474ebd0bff7"
+    },
+    {
+      "file": "train.parquet.part013",
+      "offset": 6000000000,
+      "size": 500000000,
+      "sha256": "e04bc6cd610ddb456654f55300e43bc109b435dcf4b38bfbe0ab54bc666469f2"
+    },
+    {
+      "file": "train.parquet.part014",
+      "offset": 6500000000,
+      "size": 500000000,
+      "sha256": "91b1d1a280acf7c7db3b860887b28e7b0d4c4b88d8795f5fb90702f9c2441930"
+    },
+    {
+      "file": "train.parquet.part015",
+      "offset": 7000000000,
+      "size": 500000000,
+      "sha256": "200fc996de68cf42178b430be32d0d43748fd879652b814747ad580181abb38f"
+    },
+    {
+      "file": "train.parquet.part016",
+      "offset": 7500000000,
+      "size": 500000000,
+      "sha256": "4a88b449c84e9427dd34ac81bc4417b9afa330784b5eb19e3af4f456695fa960"
+    },
+    {
+      "file": "train.parquet.part017",
+      "offset": 8000000000,
+      "size": 500000000,
+      "sha256": "b42730bdf2ded225c3977bd8e17256d517d89bd84a0d96de8d548b835b7b45c7"
+    },
+    {
+      "file": "train.parquet.part018",
+      "offset": 8500000000,
+      "size": 500000000,
+      "sha256": "e8a45abb4b8810d178154caa9e6268a5a697fcdcff67fe40b327273b7b42c624"
+    },
+    {
+      "file": "train.parquet.part019",
+      "offset": 9000000000,
+      "size": 500000000,
+      "sha256": "9ecfe69df80f88d93c336f2a84e145c0b779c0ac2cdc6d59e11fe706fb48a7d9"
+    },
+    {
+      "file": "train.parquet.part020",
+      "offset": 9500000000,
+      "size": 494581265,
+      "sha256": "9239d16cc639651e56d4f04191c08d264be822a7f20872d907826b4ef82f4f47"
+    }
+  ]
+}
